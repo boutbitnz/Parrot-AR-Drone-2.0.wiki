@@ -135,15 +135,15 @@ blackbox records all mission data (raw video, navdata, etc.) on the disk.
 <br />
 
 ##Resources
- * **AR Drone Modification (AR Drone zip tie mod)**
+**AR Drone Modification (AR Drone zip tie mod)**
 <br />
  http://www.droneflyers.com/2013/02/your-first-ar-drone-modification-should-be-landing-gear/
 
-* **A blog on Dancing Parrot Ar.Drone 2.0s**
+**A blog on Dancing Parrot Ar.Drone 2.0s**
 <br />
 http://diydrones.com/profiles/blogs/dancing-parrot-ar-drone-2-0s
 
-* **Drone stability guide**
+**Drone stability guide**
 <br />
 How to Troubleshoot and Reset your AR Drone (1.0 and 2.0) after a crash
 http://www.droneflyers.com/2013/03/how-to-troubleshoot-your-ar-drone-1-0-and-2-0-after-a-crash/
